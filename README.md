@@ -2,7 +2,7 @@
 
 **_"An immersive, scroll-driven visual story. Every frame reveals itself as you scroll - smooth, cinematic, and built to carry any topic."_**
 
-## [**Live Demo: https://scrollsequence-website-template.vercel.app**](https://scrollsequence-website-template.vercel.app)
+## [**Live: https://scrollsequence-website-template.vercel.app**](https://scrollsequence-website-template.vercel.app)
 
 ---
 
