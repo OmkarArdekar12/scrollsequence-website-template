@@ -97,5 +97,3 @@ http://localhost:3000
 **Omkar Ardekar**
 
 ## [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=internet&logoColor=white)](https://linkedin.com/in/omkarardekar09)
-
----
